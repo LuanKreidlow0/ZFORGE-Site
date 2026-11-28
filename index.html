@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Z FORGE: impressão 3D sob medida em Brusque</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAA8CAMAAADhV0xWAAAAYFBMVEXSKwLfNgLbMQK2FQD9WQfvRgXwQwSqVQD/owj//x/lOgMAAADsQQTdNAL/AADUKwDVLQF/AAD+VQHlOQO/PwDkNwL9PwDuQgTmOgTvRAT/fwKzAgDsRQTvRgTUKwHiOAMoGu1nAAAAIHRSTlMaY6EWJ3GPAwkD/QD5+QEjsAIFuATMBM85sgQJNkxQj6yJOhEAAAIgSURBVHja3ZcNU4MwDIbL3KaSULTjQ0C2//8vDbQdlDWEE73zzOkYH++TNkvaoD5xlzVqN+AjJcvI0m/ZxQK+bXhRyV7AvhG4KSDa/5E5nqM/HS/gcNc+5O7cn/6hEfxWDFC++BNT6LdlnI/s7Mr4WSv1tsUO3AgOCjbZhYnS2SjQkhVgGozrDwDyCFqoGP/pmbyLAA1PjU9G69ZlKWICnRZH0MIL5z8BA+IUNHQlE78eChABz2BqJh+vVr8OMKAY/2kPFYiADlSNQbGPX4eDcv5XAQYM47/Mx/gJAM2Ovz5Oeh5gHuLn86B8mulZAB+/sp3rOYCBnPxj4HmMITaBfw5g4FimGVO+LYiAjhs/Ni8LfRRQwGe9ELoV6Tb8OCKA9Ez63ah8QQRUkCOGzm0c8RTRPwIq1j+V76P+AUD+Gf0pql8CCugXu6KfSHIvnzVABbTbz3//zP8lvnxXAQVcmeWH1QcAAz0z/yurnwN4/0dePwFo/zhhWLt+FcqZ+AUAbYL4Zf4rHT7C8osDBn18+a3X9Q5A+hOzfCjQIALs+MXljwVQiZwx0sJQ+9BJ+gGgW7jZbjdbtLylob1JBJD/Wzx+jRL9E+Bdv56R6Z+g0u+S0R7F9D/N66bmR6nm3nr5lRvt9qHyLaYuQ9YtLXaNMZXutL8AmN4DYh0uTu8OwbmLeYrKrXrZPWzpmIz+6CvbJ6mL7/TEfwhiLb8qrN79AnW1qC+QydfrAAAAAElFTkSuQmCC">
 <meta name="description" content="Peças sob medida, protótipos e reposição de peças impressas em 3D. Orçamento pelo WhatsApp. Pix, Bitcoin ou dinheiro.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +22,8 @@ a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:10;background:var(--dark);color:var(--dink);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid #2a201b}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-.logo{font-weight:900;font-size:22px;text-decoration:none;letter-spacing:.02em}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:.04em}
+.logo img{height:32px;width:auto;display:block}
 .logo b{background:linear-gradient(180deg,var(--em2),#ff4d1a);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav{display:flex;gap:20px;font-size:14px;align-items:center}
 nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
@@ -94,7 +96,7 @@ footer b{color:var(--dink)}
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#topo"><b>Z</b> FORGE</a>
+  <a class="logo" href="#topo"><img src="data:image/png;base64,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" alt="Z FORGE" width="34" height="32"><span>FORGE</span></a>
   <nav><a class="hide" href="#servicos">Serviços</a><a class="hide" href="#material">Materiais</a><a class="hide" href="#duvidas">Dúvidas</a><a class="btn sm" href="#orcamento">Orçamento</a></nav>
 </div></header>
 
@@ -187,7 +189,7 @@ footer b{color:var(--dink)}
 
 <a class="btn wa" id="wa" href="#orcamento">Orçamento</a>
 
-<footer><div class="wrap"><b>Z FORGE</b> · Impressão 3D sob medida · Brusque, SC<br>Cores e materiais sujeitos à disponibilidade de filamento.</div></footer>
+<footer><div class="wrap"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAA8CAMAAADhV0xWAAAAYFBMVEXSKwLfNgLbMQK2FQD9WQfvRgXwQwSqVQD/owj//x/lOgMAAADsQQTdNAL/AADUKwDVLQF/AAD+VQHlOQO/PwDkNwL9PwDuQgTmOgTvRAT/fwKzAgDsRQTvRgTUKwHiOAMoGu1nAAAAIHRSTlMaY6EWJ3GPAwkD/QD5+QEjsAIFuATMBM85sgQJNkxQj6yJOhEAAAIgSURBVHja3ZcNU4MwDIbL3KaSULTjQ0C2//8vDbQdlDWEE73zzOkYH++TNkvaoD5xlzVqN+AjJcvI0m/ZxQK+bXhRyV7AvhG4KSDa/5E5nqM/HS/gcNc+5O7cn/6hEfxWDFC++BNT6LdlnI/s7Mr4WSv1tsUO3AgOCjbZhYnS2SjQkhVgGozrDwDyCFqoGP/pmbyLAA1PjU9G69ZlKWICnRZH0MIL5z8BA+IUNHQlE78eChABz2BqJh+vVr8OMKAY/2kPFYiADlSNQbGPX4eDcv5XAQYM47/Mx/gJAM2Ovz5Oeh5gHuLn86B8mulZAB+/sp3rOYCBnPxj4HmMITaBfw5g4FimGVO+LYiAjhs/Ni8LfRRQwGe9ELoV6Tb8OCKA9Ez63ah8QQRUkCOGzm0c8RTRPwIq1j+V76P+AUD+Gf0pql8CCugXu6KfSHIvnzVABbTbz3//zP8lvnxXAQVcmeWH1QcAAz0z/yurnwN4/0dePwFo/zhhWLt+FcqZ+AUAbYL4Zf4rHT7C8osDBn18+a3X9Q5A+hOzfCjQIALs+MXljwVQiZwx0sJQ+9BJ+gGgW7jZbjdbtLylob1JBJD/Wzx+jRL9E+Bdv56R6Z+g0u+S0R7F9D/N66bmR6nm3nr5lRvt9qHyLaYuQ9YtLXaNMZXutL8AmN4DYh0uTu8OwbmLeYrKrXrZPWzpmIz+6CvbJ6mL7/TEfwhiLb8qrN79AnW1qC+QydfrAAAAAElFTkSuQmCC" alt="" width="28" height="26" style="vertical-align:middle;margin-right:8px"><b>Z FORGE</b> · Impressão 3D sob medida · Brusque, SC<br>Cores e materiais sujeitos à disponibilidade de filamento.</div></footer>
 
 <script>
 /* EDITE AQUI: número do WhatsApp (só dígitos, com 55 e DDD), fotos e textos */
